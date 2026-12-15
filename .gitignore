@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.test
+cookies.txt
+old-cookies.txt
+.test-dist/
+.pgdata/
+.DS_Store
+PR8-nest-auth.zip
